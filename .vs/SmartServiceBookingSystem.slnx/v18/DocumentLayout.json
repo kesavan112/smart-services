@@ -1,0 +1,402 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\data\\smartservicedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\data\\smartservicedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\controllers\\feedbackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\controllers\\feedbackcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\controllers\\bookingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\models\\feedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\controllers\\servicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\controllers\\servicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\smartserviceapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\smartserviceapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\controllers\\providercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\controllers\\providercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\migrations\\20260416054351_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\migrations\\20260416054351_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\migrations\\smartservicedbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\migrations\\smartservicedbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\models\\provider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\models\\provider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\smartserviceapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\smartserviceapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\smartserviceapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\smartserviceapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\migrations\\20260416171946_updatebookingschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\migrations\\20260416171946_updatebookingschema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\migrations\\20260416164719_updatebookingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\migrations\\20260416164719_updatebookingmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\migrations\\20260417045221_addservicetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\migrations\\20260417045221_addservicetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|c:\\users\\kesav\\source\\repos\\smartservicebookingsystem\\smartserviceapi\\migrations\\20260417091714_addfeedbacktable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{510051D5-E6F0-76F7-F30F-398ADF451177}|SmartServiceAPI\\SmartServiceAPI.csproj|solutionrelative:smartserviceapi\\migrations\\20260417091714_addfeedbacktable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FeedbackController.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Controllers\\FeedbackController.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Controllers\\FeedbackController.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Controllers\\FeedbackController.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Controllers\\FeedbackController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:14:06.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Feedback.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Models\\Feedback.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Models\\Feedback.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Models\\Feedback.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Models\\Feedback.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:12:52.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookingController.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Controllers\\BookingController.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Controllers\\BookingController.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Controllers\\BookingController.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Controllers\\BookingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:57:47.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SmartServiceAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-16T07:55:31.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SmartServiceDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Data\\SmartServiceDbContext.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Data\\SmartServiceDbContext.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Data\\SmartServiceDbContext.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Data\\SmartServiceDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA4wBQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:04:42.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260417091714_AddFeedbackTable.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Migrations\\20260417091714_AddFeedbackTable.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Migrations\\20260417091714_AddFeedbackTable.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Migrations\\20260417091714_AddFeedbackTable.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Migrations\\20260417091714_AddFeedbackTable.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T09:17:14.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServiceController.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Controllers\\ServiceController.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Controllers\\ServiceController.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Controllers\\ServiceController.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Controllers\\ServiceController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:55:32.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Models\\Booking.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Models\\Booking.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:03:19.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Program.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Program.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAIwDwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:06:06.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Models\\Service.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Models\\Service.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Models\\Service.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Models\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:03:01.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260417045221_AddServiceTable.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Migrations\\20260417045221_AddServiceTable.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Migrations\\20260417045221_AddServiceTable.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Migrations\\20260417045221_AddServiceTable.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Migrations\\20260417045221_AddServiceTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T04:52:21.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:49:25.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260416164719_UpdateBookingModel.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Migrations\\20260416164719_UpdateBookingModel.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Migrations\\20260416164719_UpdateBookingModel.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Migrations\\20260416164719_UpdateBookingModel.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Migrations\\20260416164719_UpdateBookingModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T16:47:19.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260416171946_UpdateBookingSchema.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Migrations\\20260416171946_UpdateBookingSchema.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Migrations\\20260416171946_UpdateBookingSchema.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Migrations\\20260416171946_UpdateBookingSchema.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Migrations\\20260416171946_UpdateBookingSchema.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T17:19:46.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SmartServiceAPI.http",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\SmartServiceAPI.http",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\SmartServiceAPI.http",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\SmartServiceAPI.http",
+              "RelativeToolTip": "SmartServiceAPI\\SmartServiceAPI.http",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-16T07:55:12.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\appsettings.json",
+              "RelativeToolTip": "SmartServiceAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-16T04:57:58.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Models\\User.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:02:42.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProviderController.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Controllers\\ProviderController.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Controllers\\ProviderController.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Controllers\\ProviderController.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Controllers\\ProviderController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA0wCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:52:38.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260416054351_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Migrations\\20260416054351_InitialCreate.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Migrations\\20260416054351_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Migrations\\20260416054351_InitialCreate.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Migrations\\20260416054351_InitialCreate.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:43:52.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SmartServiceDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Migrations\\SmartServiceDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Migrations\\SmartServiceDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Migrations\\SmartServiceDbContextModelSnapshot.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Migrations\\SmartServiceDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:46:45.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Provider.cs",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Models\\Provider.cs",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\Models\\Provider.cs",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\Models\\Provider.cs",
+              "RelativeToolTip": "SmartServiceAPI\\Models\\Provider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:03:38.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SmartServiceAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\SmartServiceAPI.csproj",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\SmartServiceAPI.csproj",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\SmartServiceAPI.csproj",
+              "RelativeToolTip": "SmartServiceAPI\\SmartServiceAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-16T04:47:43.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SmartServiceAPI",
+              "DocumentMoniker": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\SmartServiceAPI.csproj",
+              "RelativeDocumentMoniker": "SmartServiceAPI\\SmartServiceAPI.csproj",
+              "ToolTip": "C:\\Users\\KESAV\\source\\repos\\SmartServiceBookingSystem\\SmartServiceAPI\\SmartServiceAPI.csproj",
+              "RelativeToolTip": "SmartServiceAPI\\SmartServiceAPI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-16T04:48:01.471Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
